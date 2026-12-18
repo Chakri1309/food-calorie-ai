@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Environments
+.venv/
+venv/
+.env
+
+# React frontend
+frontend/node_modules/
+frontend/dist/
+
+# Model artifacts and generated outputs
+weights/
+!weights/.gitkeep
+/*.pt
+runs/
+outputs/*
+!outputs/.gitkeep
+reports/*
+!reports/.gitkeep
+
+# Data (keep the small nutrition table and sample demo image)
+data/food_detection/
+data/*.csv
+!data/nutrition.csv
+!data/calorie_eval.template.csv
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

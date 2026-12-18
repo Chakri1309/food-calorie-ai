@@ -1,0 +1,56 @@
+label,display_name,aliases,kcal_per_100g,protein_g,carbs_g,fat_g,fiber_g,typical_serving_g
+pizza,Pizza,pizza slice|margherita|pepperoni pizza,266,11.0,33.0,10.0,2.3,200
+banana,Banana,,89,1.1,22.8,0.3,2.6,118
+apple,Apple,,52,0.3,13.8,0.2,2.4,182
+orange,Orange,,47,0.9,11.8,0.1,2.4,140
+broccoli,Broccoli,,34,2.8,6.6,0.4,2.6,90
+carrot,Carrot,,41,0.9,9.6,0.2,2.8,80
+sandwich,Sandwich,,250,11.0,30.0,9.0,2.0,180
+hot_dog,Hot dog,hot dog|hotdog|frankfurter,290,10.0,24.0,17.0,1.5,120
+donut,Donut,doughnut,452,4.9,51.0,25.0,1.5,60
+cake,Cake,,350,4.0,50.0,15.0,1.0,100
+burger,Burger,hamburger|cheeseburger,295,15.0,30.0,13.0,2.0,200
+french_fries,French fries,fries|chips,312,3.4,41.0,15.0,3.8,117
+white_rice,White rice,rice|steamed rice|bowl of rice|plain rice,130,2.7,28.0,0.3,0.4,150
+brown_rice,Brown rice,,112,2.6,23.0,0.9,1.8,150
+chapati,Chapati / Roti,roti|phulka|whole wheat flatbread,297,9.0,50.0,7.0,6.0,60
+naan,Naan,,310,9.0,50.0,8.0,2.4,90
+dal,Dal / Lentil curry,lentil curry|lentils|dal curry|daal,116,5.5,16.0,3.5,4.0,150
+paneer_curry,Paneer curry,paneer|palak paneer|shahi paneer,190,8.0,8.0,15.0,2.0,180
+chicken_curry,Chicken curry,chicken masala|murgh curry,150,14.0,5.0,8.0,1.0,200
+biryani,Biryani,chicken biryani|veg biryani,170,8.0,23.0,5.0,1.0,250
+idli,Idli,,58,2.0,12.0,0.3,0.9,100
+dosa,Dosa,,168,4.0,29.0,4.0,1.6,100
+samosa,Samosa,,308,5.6,32.0,17.0,2.0,60
+salad,Garden salad,mixed salad|green salad|side salad,25,1.2,4.0,0.3,1.5,100
+caesar_salad,Caesar salad,,190,6.0,5.0,17.0,1.0,150
+pasta,Pasta,pasta dish|penne|spaghetti,160,6.0,31.0,1.0,1.8,200
+noodles,Noodles,chow mein|hakka noodles,138,4.5,25.0,2.0,1.2,200
+soup,Soup,vegetable soup|tomato soup,60,2.5,8.0,2.0,1.0,250
+egg,Egg,boiled egg|fried egg,155,13.0,1.1,11.0,0.0,100
+omelette,Omelette,omelet,154,11.0,1.0,12.0,0.0,120
+grilled_chicken,Grilled chicken,chicken breast|roast chicken|chicken,165,31.0,0.0,3.6,0.0,150
+fish_curry,Fish curry,fish,140,12.0,5.0,8.0,0.5,180
+curd,Curd / Yogurt,yogurt|dahi|raita,61,3.5,4.7,3.3,0.0,150
+ice_cream,Ice cream,icecream,207,3.5,24.0,11.0,0.7,100
+chocolate,Chocolate,chocolate bar,546,5.0,61.0,31.0,3.4,30
+cookie,Cookie,biscuit,480,5.5,63.0,23.0,2.3,30
+coffee,Black coffee,,2,0.1,0.0,0.0,0.0,240
+latte,Latte / Milk coffee,cafe latte|milk coffee,54,2.8,5.1,2.4,0.0,240
+chai,Chai / Milk tea,tea with milk|masala chai,52,1.5,6.5,2.1,0.0,240
+milkshake,Milkshake,smoothie milkshake,112,3.9,17.0,3.0,0.0,300
+smoothie,Smoothie,fruit smoothie,70,1.5,16.0,0.5,1.0,250
+french_toast,French toast,,229,7.0,28.0,9.0,1.0,120
+pancakes,Pancakes,pancake|hotcakes,227,6.0,28.0,9.0,1.0,150
+oatmeal,Oatmeal,porridge|oats,71,2.5,12.0,1.5,1.7,250
+grapes,Grapes,,69,0.7,18.0,0.2,0.9,100
+mango,Mango,,60,0.8,15.0,0.4,1.6,165
+watermelon,Watermelon,,30,0.6,7.6,0.2,0.4,150
+strawberries,Strawberries,strawberry,32,0.7,7.7,0.3,2.0,100
+avocado,Avocado,,160,2.0,8.5,15.0,6.7,100
+tofu,Tofu,,76,8.0,1.9,4.8,0.3,100
+sushi,Sushi,,145,5.0,27.0,1.5,1.0,150
+fried_rice,Fried rice,egg fried rice|veg fried rice,163,4.5,28.0,4.0,1.0,200
+pav_bhaji,Pav bhaji,,180,4.0,25.0,7.0,3.0,250
+rasgulla,Rasgulla,,186,3.0,40.0,1.5,0.0,100
+gulab_jamun,Gulab jamun,,150,2.0,25.0,5.0,0.5,50

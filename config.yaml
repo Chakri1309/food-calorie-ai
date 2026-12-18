@@ -1,0 +1,58 @@
+# FoodLens AI - central configuration
+# All paths are relative to the project root unless they are absolute.
+
+seed: 42
+
+detector:
+  # A fine-tuned food detector is expected here. If missing, the open-vocabulary
+  # YOLO-World fallback below proposes food regions from the nutrition labels.
+  # Train your own model with train.py for measured accuracy.
+  weights: weights/food_yolov8.pt
+  fallback_weights: yolov8s.pt
+  # Open-vocabulary fallback: no training required, but labels are zero-shot
+  # approximations. Gemini verifies labels when enabled.
+  open_vocab: true
+  open_vocab_weights: yolov8s-worldv2.pt
+  # Empty means: derive prompts from data/nutrition.csv plus tableware labels.
+  open_vocab_prompts: []
+  confidence: 0.25       # low threshold catches small side dishes; raise for precision
+  iou: 0.50              # NMS IoU threshold
+  imgsz: 640
+  max_det: 30
+  tta: false             # test-time augmentation: slower, often slightly better
+  device: auto           # auto | cpu | 0 | "0,1"
+  classes: []            # optional list of detector class names to keep
+
+segmentation:
+  enabled: true
+  # SAM2 checkpoint auto-downloads through Ultralytics on first use.
+  weights: sam2.1_t.pt
+  # If SAM cannot load (offline / missing dependency), use an ellipse inside each box.
+  # This keeps the demo usable, but the output is marked as "ellipse" backend.
+  allow_fallback: true
+  # Optional: shrink each detection box to the SAM mask box before scoring.
+  # Off by default; validate it on your split with `evaluate.py refine`.
+  refine_boxes: false
+  # During SAM refinement, keep the original box if the mask box is implausibly small.
+  min_mask_box_ratio: 0.40
+
+gemini:
+  enabled: true
+  model: gemini-3.5-flash-lite
+  api_key_env: GEMINI_API_KEY
+  timeout_s: 60
+  max_image_side: 1280
+  # Gemini's image-specific gram estimate is blended with a standard serving prior.
+  gemini_weight: 0.80
+  min_confidence: 0.35
+  # Guardrails: reject wildly implausible portions from the VLM.
+  min_serving_multiplier: 0.20
+  max_serving_multiplier: 4.00
+
+nutrition:
+  csv: data/nutrition.csv
+  # Unknown detector classes are ignored instead of assigning misleading calories.
+  include_unknown: false
+
+output:
+  dir: outputs

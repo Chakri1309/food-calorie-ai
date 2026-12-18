@@ -1,0 +1,50 @@
+# Example YOLO detection dataset definition.
+# Copy this file and edit the class list to exactly match your exported labels.
+# The classes below all have a matching row in data/nutrition.csv.
+
+path: food_detection
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: pizza
+  1: burger
+  2: sandwich
+  3: french_fries
+  4: hot_dog
+  5: donut
+  6: cake
+  7: banana
+  8: apple
+  9: orange
+  10: grapes
+  11: watermelon
+  12: mango
+  13: salad
+  14: broccoli
+  15: carrot
+  16: white_rice
+  17: brown_rice
+  18: biryani
+  19: dal
+  20: paneer_curry
+  21: chicken_curry
+  22: grilled_chicken
+  23: fish_curry
+  24: egg
+  25: idli
+  26: dosa
+  27: chapati
+  28: naan
+  29: samosa
+  30: pasta
+  31: noodles
+  32: soup
+  33: curd
+  34: ice_cream
+  35: cookie
+  36: chocolate
+  37: sushi
+  38: fried_rice
+  39: pav_bhaji
